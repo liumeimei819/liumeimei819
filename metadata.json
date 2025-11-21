@@ -1,0 +1,7 @@
+{
+  "name": "交互2",
+  "description": "A heartwarming stray animal protection and adoption platform featuring a cute, interactive design.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
